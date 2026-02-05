@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: Arial;
+        padding: 10px;
+        width: 260px;
+      }
+      button {
+        margin-top: 8px;
+        width: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <h4>Medical Claim Auto Fill</h4>
+
+    <input type="file" id="imageFiles" accept="image/*" multiple />
+    <button id="startBtn">Start Auto Fill</button>
+    <div style="font-size: 12px; color: #555; margin-top: 6px">
+      Select one or more bill images to extract details.
+    </div>
+
+    <div id="status"></div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
